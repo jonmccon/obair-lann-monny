@@ -83,3 +83,7 @@ Set this environment variable in Vercel (Production and Preview):
 Optional:
 
 - `CONTACT_FORM_SOURCE` — source label included in Discord notifications (defaults to `jonmccon.com`)
+
+## Design system
+
+`DESIGN.md` describes the visual identity for coding agents. Validate with `npx @google/design.md lint DESIGN.md`. CSS in `public/css/` is the source of truth; update both together.
